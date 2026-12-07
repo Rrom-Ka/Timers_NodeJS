@@ -20,25 +20,10 @@
 
 _Для запуска любого из проектов перейдите в его папку (`cd название-папки`), выполните `npm install`, создайте файл `.env` с настройками и запустите через `npm run dev`._
 # Timers_NodeJS
+1. **Клонируйте полный репозиторий:**
+   ```bash
+   git clone https://github.com/Rrom-Ka/Timers_NodeJS.git
 
-## 📦 Установка и запуск
-
-1. **Клонируйте репозиторий:**
-   ```bash
-   git clone https://github.com/Rrom-Ka/VK_MapycR.git
-   
-2. **Перейдите в папку:**
-   ```bash
-   cd VK_MapycR/
-
-3. **Установите зависимости**
-   ```bash
-   npm i
-
-4. **Запуск проекта в режиме разработки**
-   ```bash
-   npm run dev
-   
-5. **Финальная сборка**
-   ```bash
-   npm run build
+**Установите зависимости из соответсnвующей папки auth/, noauth/:** 
+   - [auth](./auth/README.md)
+   - [noauth](./noauth/README.md)

@@ -25,5 +25,5 @@ _Для запуска любого из проектов перейдите в 
    git clone https://github.com/Rrom-Ka/Timers_NodeJS.git
 
 **Установите зависимости из соответсnвующей папки auth/, noauth/:** 
-   - [auth](./auth/README.md)
-   - [noauth](./noauth/README.md)
+   - [auth/README](./auth/README.md)
+   - [noauth/README](./noauth/README.md)

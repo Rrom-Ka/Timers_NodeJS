@@ -27,3 +27,6 @@ _Для запуска любого из проектов перейдите в 
 **Установите зависимости из соответсnвующей папки auth/, noauth/:** 
    - [auth/README](./auth/README.md)
    - [noauth/README](./noauth/README.md)
+
+**прямая ссылка на официальный .msi-установщик MongoDB Community Server (версия 8.0.17 для Windows x64) с CDN-сервера FastDL:**
+https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.17-signed.msi

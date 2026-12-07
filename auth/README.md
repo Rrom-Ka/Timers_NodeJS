@@ -20,7 +20,7 @@
 - Node.js (Платформа)
 - Express.js (Веб-фреймворк)
 - MongoDB Драйвер v3.6 (База данных)
-- ws (WebSocket-сервер)
+- WS (WebSocket-сервер)
 - Nunjucks (Шаблонизатор на сервере)
 - Cookie-parser & Body-parser (Middleware для обработки кук и форм)
 

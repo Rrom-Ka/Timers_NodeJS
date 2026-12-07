@@ -38,7 +38,7 @@
 
 ### 1. Клонирование репозитория
 ```bash
-git clone https://github.com/Rrom-Ka/Timers_NodeJS/auth
+git clone https://github.com/Rrom-Ka/Timers_NodeJS/auth.git
 ```
 ### 2. Перейдите в папку
 ```bash

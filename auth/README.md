@@ -67,11 +67,17 @@ npm install
 ### 4. Настройка переменных окружения
 
 Создайте файл **`.env`** в корневом каталоге проекта и укажите ваши параметры конфигурации:
+для локальной БД
 
 ```env
 PORT=3000
-DB_URI=mongodb://localhost:27017
-PASSWORD_SALT=замените_на_ваш_секретный_длинный_ключ_для_соли
+DB_URI=mongodb://127.0.0.1:27017/timers
+NODE_ENV=development
+```
+для облачной БД
+```env
+PORT=3000
+DB_URI=mongodb+srv://<ваш_логин>:<ваш_пароль>@cluster0.hh0epwd.mongodb.net/?appName=Cluster0
 NODE_ENV=development
 ```
 

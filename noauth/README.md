@@ -64,12 +64,12 @@ cd Timers_NodeJS
 
 ### 3. Выбираем только папку auth
 ```bash
-git sparse-checkout set auth
+git sparse-checkout set noauth
 ```
 
 ### 4. Перейдите в папку
 ```bash
-cd auth
+cd noauth
 ```
 
 ### 5. Установка зависимостей

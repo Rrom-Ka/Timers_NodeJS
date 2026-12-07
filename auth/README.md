@@ -36,13 +36,20 @@
 
 ## 🔧 Установка и запуск проекта
 
+git clone https://github.com/Rrom-Ka/Timers_NodeJS/edit/main/auth.git
 ### 1. Клонирование репозитория
 ```bash
-git clone https://github.com/Rrom-Ka/Timers_NodeJS/edit/main/auth.git
+git clone --filter=blob:none --sparse https://github.com/Rrom-Ka/Timers_NodeJS
 ```
 ### 2. Перейдите в папку
 ```bash
-cd имя-репозитория
+cd Timers_NodeJS
+```
+
+### 2.1. Перейдите в папку
+```bash
+```
+git sparse-checkout set auth
 
 
 ### 3. Установка зависимостей

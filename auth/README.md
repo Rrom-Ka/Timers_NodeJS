@@ -36,10 +36,6 @@
 
 ## 🔧 Установка и запуск проекта
 
-1. **Клонируйте репозиторий:**
-   ```bash
-   git clone https://github.com/Rrom-Ka/Timers_NodeJS/auth
-
 ### 1. Клонирование репозитория
 ```bash
 git clone https://github.com/Rrom-Ka/Timers_NodeJS/auth
